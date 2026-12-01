@@ -7,12 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a research scientist at, and during my Ph.D. work closely with [MBZUAI](https://mbzuai.ac.ae) [IFM](https://ifm.ai), advised by Hector Liu and Prof Eric Xing.
+I am a research engineer at Bytedance in Seed Infra.
 
 I received my Ph.D. in Data Science from [Halıcıoğlu Data Science Institute](https://datascience.ucsd.edu) of UC San Diego, advised by [Prof. Zhiting Hu](https://zhiting.ucsd.edu).
 Prior to joining UCSD, I obtained my B.ENG. degree at [ACM Honors Class](https://acm.sjtu.edu.cn/home),
 [Shanghai Jiao Tong University](https://www.sjtu.edu.cn) in June 2022,
 advised by [Prof. Yong Yu](https://apex.sjtu.edu.cn/members/yyu).
+During my Ph.D., I also worked closely with [MBZUAI](https://mbzuai.ac.ae) [IFM](https://ifm.ai), advised by Hector Liu and Prof Eric Xing.
 
 I work on foundation models and reasoning.
 

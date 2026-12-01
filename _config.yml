@@ -24,11 +24,11 @@ author:
   avatar           : "avatar.png"
   name             : "Yi Gu (顾逸)"
   pronouns         : "he/him/his"
-  bio              : "Research Scientist at IFM / Ph.D. Candidate at UCSD"
-  location         : "Sunnyvale, CA"
+  bio              : "Research Engineer at Bytedance"
+  location         : "San Jose, CA"
   employer         : 
   uri              : # URL
-  email            : "yig025 at ucsd dot edu"
+  email            : # "yig025 at ucsd dot edu"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
