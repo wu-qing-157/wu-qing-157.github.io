@@ -20,9 +20,9 @@ I work on foundation models and reasoning.
 Selected Publications
 ======
 <a name="pan2"></a>
-**PAN 2**\
-MBZUAI IFM PAN Team\
-[[Website]](https://ifm.ai/pan/) [[Weights]](https://huggingface.co/IFM/PAN2) [[vLLM-Omni]](https://recipes.vllm.ai/IFM/PAN2) <a role="link" aria-disabled="true" style="color: gray; cursor: not-allowed;">[Paper coming soon]</a> [[Code]](https://github.com/ifm-ai/PAN2)
+**PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning**\
+MBZUAI IFM PAN Team / Co-first author\
+[[Website]](https://ifm.ai/pan/) [[Weights]](https://huggingface.co/IFM/PAN2) [[vLLM-Omni]](https://recipes.vllm.ai/IFM/PAN2) [[Paper]](https://arxiv.org/abs/2611.38268v1) [[Code]](https://github.com/ifm-ai/PAN2)
 
 <!--
 **Accelerating Structured Chain-of-Thought in Autonomous Vehicles**\
@@ -40,15 +40,16 @@ Yonghao Zhuang, Junda Chen, Bo Pang, **Yi Gu**, Yibo Zhu, Yimin Jiang, Ion Stoic
 Shibo Hao\*, **Yi Gu**\*, Haodi Ma, Joshua Jiahua Hong, Zhen Wang, Daisy Zhe Wang, Zhiting Hu\
 ***EMNLP 2023*** [[Paper]](https://arxiv.org/abs/2305.14992) [[Code]](https://github.com/Ber666/RAP) [[State of AI Report 2023]](https://docs.google.com/presentation/d/156WpBF_rGvf4Ecg19oM1fyR51g4FAmHV3Zs0WLukrLQ/edit#slide=id.g24daeb7f4f0_0_3930)
 
-\* indicates equal contribution
+Other publications can be found on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.
 
-Honors and Awards
+<sub><sup>\* indicates equal contribution</sup></sub>
+
+Awards
 ======
-Zhiyuan Outstanding Student Scholarship, 2022\
-National Scholarship of P.R. China, 2021\
-Rong Chang Scholarship in Technological Innovation, 2019 and 2020\
-*Gold Medal*, the International Collegiate Programming Contest (ICPC) 2019 Xuzhou Site\
-*Champion*, the International Collegiate Programming Contest (ICPC) 2018 Singapore Site
+*Champion*, the International Collegiate Programming Contest (ICPC) 2018 Singapore Site\
+*Gold Medal*, the International Collegiate Programming Contest (ICPC) 2019 Xuzhou Site
+<!--Zhiyuan Outstanding Student Scholarship, 2022-->
+<!--National Scholarship of P.R. China, 2021-->
+<!--Rong Chang Scholarship in Technological Innovation, 2019 and 2020-->
 
-
-<sub><sup>Updated on Nov. 12, 2026</sup></sub>
+<sub><sup>Updated on Dec. 10, 2026</sup></sub>
